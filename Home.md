@@ -1,0 +1,2 @@
+Inspired by [DevToys](https://github.com/veler/DevToys)
+XDev helps with daily development tasks like formatting JSON, base64 encoding / decoding and others. No need to use many untrustworthy websites to do simple tasks with your data.
